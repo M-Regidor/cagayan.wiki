@@ -28,8 +28,8 @@
 | id                | bigint    | not null, primary key         |
 | name              | string    | not null                      |
 | description       | text      |                               |
-| price             | numeric   | not null                      |
-| rating            | numeric   |                               |
+| price             | integer   | not null                      |
+| rating            | integer   |                               |
 | category          | string    |                               |
 
 ### Carts
