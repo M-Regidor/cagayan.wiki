@@ -27,7 +27,7 @@
 |-------------------|-----------|-------------------------------|
 | id                | bigint    | not null, primary key         |
 | name              | string    | not null                      |
-| description       | text      |                               |
+| description       | text      | not null                      |
 | price             | integer   | not null                      |
 | rating            | integer   |                               |
 | category          | string    |                               |
