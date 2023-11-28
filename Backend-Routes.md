@@ -27,3 +27,7 @@
 #### Purchase History
 - **GET** `/api/purchase_history` - returns the user's purchase history
 - **POST** `/api/purchase_history` - add a product to the purchase history
+
+#### Session
+- **POST** `/api/session` - create user session
+- **DELETE** `/api/session' - end user session
