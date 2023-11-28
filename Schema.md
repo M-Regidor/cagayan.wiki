@@ -17,9 +17,6 @@
 - `index on email`, unique: true
 - `index on session_token`, unique: true
 
-**Associations:**
-- `has_many :chirps`
-- `has_many :likes`
 
 ### Products
 
@@ -39,7 +36,7 @@
 
 | Column Name       | Data Type | Details                       |
 |-------------------|-----------|-------------------------------|
-| favorite_id       | bigint    | not null, primary key         |
+| id                | bigint    | not null, primary key         |
 | user_id           | bigint    | not null, indexed, foreign key|
 | product_id        | bigint    | not null, indexed, foreign key|
 | created_at        | datetime  | not null                      |
@@ -57,7 +54,7 @@
 
 | Column Name       | Data Type | Details                       |
 |-------------------|-----------|-------------------------------|
-| purchase_id       | bigint    | not null, primary key         |
+| id                | bigint    | not null, primary key         |
 | user_id           | bigint    | not null, indexed, foreign key|
 | product_id        | bigint    | not null, indexed, foreign key|
 | purchase_date     | datetime  | not null                      |
