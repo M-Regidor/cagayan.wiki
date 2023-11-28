@@ -31,23 +31,8 @@
 | price             | integer   | not null                      |
 | rating            | integer   | not null                      |
 | category          | string    | not null                      |
-
-### Carts
-
-| Column Name       | Data Type | Details                       |
-|-------------------|-----------|-------------------------------|
-| id                | bigint    | not null, primary key         |
-| user_id           | bigint    | not null, indexed, foreign key|
-| product_id        | bigint    | not null, indexed, foreign key|
-| quantity          | integer   |                               |
-
-**Indexes:**
-- `index on user_id`
-- `index on product_id`
-
-**Associations:**
-- `belongs_to :user` (references users)
-- `belongs_to :product`
+| created_at        | datetime  | not null                      |
+| updated_at        | datetime  | not null                      |
 
 ### Favorite Items
 
@@ -56,6 +41,8 @@
 | favorite_id       | bigint    | not null, primary key         |
 | user_id           | bigint    | not null, indexed, foreign key|
 | product_id        | bigint    | not null, indexed, foreign key|
+| created_at        | datetime  | not null                      |
+| updated_at        | datetime  | not null                      |
 
 **Indexes:**
 - `index on user_id`
@@ -73,6 +60,8 @@
 | user_id           | bigint    | not null, indexed, foreign key|
 | product_id        | bigint    | not null, indexed, foreign key|
 | purchase_date     | datetime  | not null                      |
+| created_at        | datetime  | not null                      |
+| updated_at        | datetime  | not null                      |
 
 **Indexes:**
 - `index on user_id`
