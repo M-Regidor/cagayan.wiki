@@ -29,8 +29,8 @@
 | name              | string    | not null                      |
 | description       | text      | not null                      |
 | price             | integer   | not null                      |
-| rating            | integer   |                               |
-| category          | string    |                               |
+| rating            | integer   | not null                      |
+| category          | string    | not null                      |
 
 ### Carts
 
