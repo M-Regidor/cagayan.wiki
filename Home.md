@@ -4,7 +4,7 @@ Welcome to the Cagayan wiki!
 
 Cagayan live
 
-* Feature List
+* [Feature List](https://github.com/integgy/Cagayan/wiki/feature-list)
 * Schema
 * Sample State
 * Frontend Routes and Components
