@@ -1,86 +1,35 @@
-# Backend Routes
+## Backend Routes
 
-### Users
+### HTML
+- **GET** `/` - `ProductsController#FrontendIndex`
 
-| Column Name       | Data Type | Details                      |
-|-------------------|-----------|------------------------------|
-| id                | bigint    | not null, primary key        |
-| username          | string    | not null, indexed, unique    |
-| email             | string    | not null, indexed, unique    |
-| password_digest   | string    | not null                     |
-| session_token     | string    | not null, indexed, unique    |
-| created_at        | datetime  | not null                     |
-| updated_at        | datetime  | not null                     |
+### API Endpoints
 
-**Indexes:**
-- `index on username`, unique: true
-- `index on email`, unique: true
-- `index on session_token`, unique: true
+#### Users
+- **GET** `/api/users` - returns user information
+- **POST** `/api/users` - create a new user
+- **GET** `/api/users/:id` - returns information for a specific user
+- **PATCH** `/api/users/:id` - update user information
+- **DELETE** `/api/users/:id` - delete a user
 
-**Associations:**
-- `has_many :chirps`
-- `has_many :likes`
+#### Products
+- **GET** `/api/products` - returns a list of products
+- **GET** `/api/products/:id` - returns information for a specific product
+- **POST** `/api/products` - create a new product
+- **PATCH** `/api/products/:id` - update product information
+- **DELETE** `/api/products/:id` - delete a product
 
-### Products
+#### Carts
+- **GET** `/api/carts` - returns the user's shopping cart
+- **POST** `/api/carts` - add a product to the shopping cart
+- **PATCH** `/api/carts/:id` - update the quantity of a product in the shopping cart
+- **DELETE** `/api/carts/:id` - remove a product from the shopping cart
 
-| Column Name       | Data Type | Details                       |
-|-------------------|-----------|-------------------------------|
-| id                | bigint    | not null, primary key         |
-| name              | string    | not null                      |
-| description       | text      |                               |
-| price             | integer   | not null                      |
-| rating            | integer   |                               |
-| category          | string    |                               |
+#### Favorite Items
+- **GET** `/api/favorite_items` - returns the user's favorite items
+- **POST** `/api/favorite_items` - add a product to the favorites list
+- **DELETE** `/api/favorite_items/:id` - remove a product from the favorites list
 
-### Carts
-
-| Column Name       | Data Type | Details                       |
-|-------------------|-----------|-------------------------------|
-| id                | bigint    | not null, primary key         |
-| user_id           | bigint    | not null, indexed, foreign key|
-| product_id        | bigint    | not null, indexed, foreign key|
-| quantity          | integer   |                               |
-
-**Indexes:**
-- `index on user_id`
-- `index on product_id`
-
-**Associations:**
-- `belongs_to :user` (references users)
-- `belongs_to :product`
-
-### Favorite Items
-
-| Column Name       | Data Type | Details                       |
-|-------------------|-----------|-------------------------------|
-| favorite_id       | bigint    | not null, primary key         |
-| user_id           | bigint    | not null, indexed, foreign key|
-| product_id        | bigint    | not null, indexed, foreign key|
-
-**Indexes:**
-- `index on user_id`
-- `index on product_id`
-
-**Associations:**
-- `belongs_to :user`
-- `belongs_to :product`
-
-### Purchase History
-
-| Column Name       | Data Type | Details                       |
-|-------------------|-----------|-------------------------------|
-| purchase_id       | bigint    | not null, primary key         |
-| user_id           | bigint    | not null, indexed, foreign key|
-| product_id        | bigint    | not null, indexed, foreign key|
-| purchase_date     | datetime  | not null                      |
-
-**Indexes:**
-- `index on user_id`
-- `index on product_id`
-
-**Associations:**
-- `belongs_to :user`
-- `belongs_to :product`
-
-
-
+#### Purchase History
+- **GET** `/api/purchase_history` - returns the user's purchase history
+- **POST** `/api/purchase_history` - add a product to the purchase history
