@@ -1,6 +1,8 @@
 # Frontend Routes
 * `/`
     * `home`
+* `/signup`
+  * `sessionForm`
 * `/login`
    * `SessionForm`
 * `/cart/userId`
