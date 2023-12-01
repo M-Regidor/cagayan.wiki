@@ -1,6 +1,6 @@
-
- {
-  entities: {
+```json
+{
+  "entities": {
     "products": {
       "1": {
         "id": 1,
@@ -27,29 +27,28 @@
         "category": "toys"
       }
     },
-    "cartItems":{
-       "1":{
-         "id:" 1,
-         "userId": 2,
-         "productId": 4
-         quantity: 4
-       
+    "cartItems": {
+      "1": {
+        "id": 1,
+        "userId": 2,
+        "productId": 4,
+        "quantity": 4
       }
     },
     "reviews": {
       "1": {
         "id": 1,
         "userId": 1,
-        "productId": 2
-        body: "Awesome use it everyday!"
+        "productId": 2,
+        "body": "Awesome use it every day!"
       }
-   },
+    }
+  },
   "errors": {
     "login": ["Incorrect username/password combination"],
-    "Review": ["Review body cant be less than 5 characters"]
+    "Review": ["Review body can't be less than 5 characters"]
   },
   "session": {
     "currentUserId": 25
   }
- }
-
+}
