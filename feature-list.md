@@ -15,9 +15,11 @@ Cagayan is an eCommerce app, a clone of Amazon, showcasing a diverse range of it
 * Users can view product details and pricing.
 * Products will have a rating and category.
 
-## 4. Searching/Filtering Products
-* Users can look up products by keywords.
-* Able to filter products by price, rating, and category.
+## 4. Cart items
+* Users can add items to cart
+* Users can remove items from cart
+* Users can view the quantity of each item in cart
+* Users can view how many items are in there cart
 
 ## 5. Favorite Items and Purchase History ()
 * Users can save products to a favorites list to view later.
