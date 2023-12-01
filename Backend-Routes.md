@@ -16,7 +16,6 @@
 - **GET** `/api/products/:id` - returns information for a specific product
 - **POST** `/api/products` - create a new product
 - **PATCH** `/api/products/:id` - update product information
-- **DELETE** `/api/products/:id` - delete a product
 
 #### Cart Items
 - **GET** `/api/cartitems` - returns a list of all the items in cart
