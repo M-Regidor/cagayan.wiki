@@ -28,9 +28,29 @@
 | price             | integer   | not null                      |
 | rating            | integer   | not null                      |
 | category          | string    | not null                      |
-| image_url         | string    | not null                      |
 | created_at        | datetime  | not null                      |
 | updated_at        | datetime  | not null                      |
+
+### CartItems
+
+| Column Name       | Data Type | Details                       |
+|-------------------|-----------|-------------------------------|
+| id                | bigint    | not null, primary key         |
+| user_id           | bigint    | not null                      |
+| product_id        | bigint    | not null                      |
+| quantity          | integer   | not null                      |
+| created_at        | datetime  | not null                      |
+| updated_at        | datetime  | not null                      |
+
+**Indexes:**
+- `index on user_id`
+- `index on product_id`
+
+**Associations:**
+- `belongs_to :user`
+- `belongs_to :product`
+
+
 
 ### Favorite Items
 
