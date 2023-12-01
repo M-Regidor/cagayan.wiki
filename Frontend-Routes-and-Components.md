@@ -5,16 +5,16 @@
   * `sessionForm`
 * `/login`
    * `SessionForm`
-* `/cart/userId`
-   * `CartCompoment`
+* `/carts`
+   * `CartIndex`
 * `/user/:userId`
     * `UserShow`
     * `UserComponet`
 * `/favorite/:userId`
    * `favoriteItemsIndex`
 * `/products`
-  * `prodcutIndex`
-* `/product/:productId`
-   * `productShow`
-* `/purchases`
-   * `purchaseIndex`
+  * `productsIndex`
+    * `/products/:productId`
+       * `ProductShow`
+* `/:productId/reviews`
+   * `ReviewsIndex`
