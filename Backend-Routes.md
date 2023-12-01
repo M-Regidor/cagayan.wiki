@@ -18,6 +18,13 @@
 - **PATCH** `/api/products/:id` - update product information
 - **DELETE** `/api/products/:id` - delete a product
 
+#### Cart Items
+- **GET** `/api/cartitems` - returns a list of all the items in cart
+- **GET** `/api/cartitems/:id` - returns information for a specific product
+- **POST** `/api/cartitem` - add a item to cart
+- **PATCH** `/api/cartitem/:id` - update item quantity
+- **DELETE** `/api/cartitem/:id` - delete a item from cart
+
 #### Favorite Items
 - **GET** `/api/favorite_items` - returns the user's favorite items
 - **POST** `/api/favorite_items` - add a product to the favorites list
