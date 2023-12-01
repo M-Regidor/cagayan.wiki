@@ -21,10 +21,11 @@ Cagayan is an eCommerce app, a clone of Amazon, showcasing a diverse range of it
 * Users can view the quantity of each item in cart
 * Users can view how many items are in there cart
 
-## 5. Favorite Items and Purchase History ()
-* Users can save products to a favorites list to view later.
-* Users will have a history page showing all the purchases they made.
-* Users can visit the products in their history/favorites list.
+## 5. Reviews
+* Users can leave a review on products
+* Users can view the reviews they have submited
+* Users can delete reviews they have made
+* Users can edit reviews they have made
 
 ## 6. Dashboard ()
 * Users will have access to favorite items and purchase history in one place.
