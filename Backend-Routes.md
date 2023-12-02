@@ -7,7 +7,6 @@
 
 #### Users
 - **POST** `/api/users` - create a new user
-- **GET** `/api/users/:id` - returns information for a specific user
 - **PATCH** `/api/users/:id` - update user information
 - **DELETE** `/api/users/:id` - delete a user
 
