@@ -1,20 +1,53 @@
 # Frontend Routes
-* `/`
-    * `home`
-* `/signup`
-  * `sessionForm`
-* `/login`
-   * `SessionForm`
-* `/carts`
-   * `CartIndex`
-* `/user/:userId`
-    * `UserShow`
-    * `UserComponet`
-* `/favorite/:userId`
-   * `favoriteItemsIndex`
-* `/products`
-  * `productsIndex`
-    * `/products/:productId`
-       * `ProductShow`
-* `/:productId/reviews`
-   * `ReviewsIndex`
+```JavaScript
+  {
+    path: "/",
+    element: <Home/>,
+  },
+  {
+    path: "products",
+    element: <ProductHome/>,
+    children: [
+        {
+          index: true,
+          element: <ProductIndex/>
+        },
+        {
+          path: ":productId",
+          element: <ProductShow/>
+        },
+        {
+          path: ":productId/create-review",
+          element: <ReviewForm/>
+        },
+        {
+          path: ":productId/edit-review/:reviewId",
+          element: <ReviewForm/>
+        }
+    ]
+  },
+  {
+      path: "category/:category",
+      element: <SearchProducts/>
+  },
+  {
+    path: "search/:keyword",
+    element: <SearchProducts/>
+  },
+  {
+    path: "cart",
+    element: <CartItemIndex/>
+  },
+  {
+    path: "login",
+    element: <NewSessionForm/>
+  },
+  {
+    path: "signup",
+    element: <NewUserForm/>
+  },
+  {
+    path: "*",
+    element: <Navigate to={"/"}/>
+  }
+```
